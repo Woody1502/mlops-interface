@@ -21,5 +21,6 @@ def predict_review(rev: str) -> str:
 
 
 inter = gr.Interface(fn=predict_review, inputs="text", outputs="text")
+
 if __name__ == "__main__":
     inter.launch()
