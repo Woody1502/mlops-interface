@@ -1,0 +1,22 @@
+.pixi/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+
+.gradio/
+# pixi environments
+.pixi/*
+!.pixi/config.toml
